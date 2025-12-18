@@ -23,15 +23,6 @@ agecon-2023-replication/
 
 ---
 
-## Software Requirements
-
-- Stata 16 or higher (tested using Stata 17)
-
-Any required user-written Stata packages are installed automatically by the
-replication script if they are not already available.
-
----
-
 ## Data Availability
 
 The replication package relies on two datasets:
@@ -41,42 +32,6 @@ The replication package relies on two datasets:
 
 - nfdd_data.dta  
   Used for model specifications other than DiD.
-
-Due to data-use and confidentiality restrictions, these datasets are not publicly
-distributed through this repository. Authorized users should place both datasets
-in the following directory:
-
-data/raw/
-
-with the exact file names listed above.
-
----
-
-## Replication Instructions
-
-To reproduce all tables and figures reported in the article and appendix:
-
-1. Obtain access to the required datasets and place them in data/raw/.
-2. Open Stata.
-3. Set the working directory to:
-   agecon-2023-replication/stata_code
-4. Run:
-   do Replication_NFDD_AE.do
-
-The script performs all data preparation and estimation steps automatically and
-generates the replication outputs.
-
----
-
-## Output Files
-
-- Tables are saved in output/tables/
-- Figures are saved in output/figures/
-- Log files are saved in output/logs/
-
-These outputs correspond to the results reported in the published article.
-
----
 
 ## Variable Documentation
 
